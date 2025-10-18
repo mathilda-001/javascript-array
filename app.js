@@ -18,7 +18,7 @@ console.log(`numberOfStudent: ${numberOfStudent}`);
 
 //question 2
 
-const cart =[2500, 1200,3000, 1500,];
+// const cart =[2500, 1200,3000, 1500,];
 
 //add new cart
 let addNewPrice = 4000;
